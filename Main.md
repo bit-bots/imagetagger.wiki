@@ -1,1 +1,1 @@
-Welcome to the imagetagger wiki!
+Welcome to the Imagetagger wiki!
