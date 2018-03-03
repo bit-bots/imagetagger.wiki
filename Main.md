@@ -1,1 +1,1 @@
-Welcome to the Imagetagger wiki!
+Main dev page. Important stuff goes here.
